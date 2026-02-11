@@ -47,7 +47,7 @@ This ensures Ubuntu gets the whole disk and avoids weird partition leftovers.
 2. Choose the USB device (often labeled **EFI Boot**).
 3. Follow the Ubuntu Server installer prompts.
 
-Tip: during install, enable OpenSSH if it’s offered. Otherwise you can install it later. :contentReference[oaicite:5]{index=5}
+Tip: during install, enable OpenSSH if it’s offered. Otherwise you can install it later.
 
 ---
 
